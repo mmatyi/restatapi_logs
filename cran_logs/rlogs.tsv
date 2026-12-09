@@ -61808,3 +61808,13 @@ date	time	size	r_version	r_arch	r_os	package	version	country	ip_id
 2026-12-07	21:07:39	241200	4.5.0	x86_64	mingw32	restatapi	0.30.0	GR	258652
 2026-12-07	21:02:39	241083				restatapi	0.30.0	IL	68316
 2026-12-07	21:36:48	30128				restatapi	0.1.4	US	247722
+2026-12-08	04:30:19	229808				restatapi	0.22.1	DE	31555
+2026-12-08	06:49:24	73539	4.4.2	x86_64	linux-gnu	restatapi	0.25.0	US	59156
+2026-12-08	06:10:17	74540				restatapi	0.30.0	US	52
+2026-12-08	06:49:28	73516	4.4.2	x86_64	linux-gnu	restatapi	0.25.0	US	59156
+2026-12-08	07:25:43	74471	4.5.2	x86_64	linux-gnu	restatapi	0.30.0	SK	66330
+2026-12-08	07:44:22	73514	4.4.2	x86_64	linux-gnu	restatapi	0.25.0	US	59156
+2026-12-08	07:45:12	73516	4.4.2	x86_64	linux-gnu	restatapi	0.25.0	US	59156
+2026-12-08	08:57:24	246846	4.6.2	x86_64	mingw32	restatapi	0.30.0	JP	54110
+2026-12-08	13:04:42	74541	4.4.2	x86_64	linux-gnu	restatapi	0.30.0	US	59156
+2026-12-08	23:01:43	200695				restatapi	0.13.1	DE	31555
