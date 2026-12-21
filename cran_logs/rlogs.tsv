@@ -62375,3 +62375,10 @@ date	time	size	r_version	r_arch	r_os	package	version	country	ip_id
 2026-12-18	17:22:01	74469	4.6.1	aarch64	darwin27.3.0	restatapi	0.30.0	US	128389
 2026-12-18	18:52:52	241266	4.5.0	x86_64	mingw32	restatapi	0.30.0	PT	112833
 2026-12-18	19:42:57	74472	4.6.1	aarch64	darwin27.3.0	restatapi	0.30.0	US	128389
+2026-12-19	06:54:50	20324	4.6.1	x86_64	linux-gnu	restatapi	0.30.0		10
+2026-12-19	07:27:16	14534				restatapi	0.30.0		10
+2026-12-19	11:55:58	14525				restatapi	0.30.0	TW	32975
+2026-12-19	14:59:41	74463				restatapi	0.30.0		10
+2026-12-19	14:01:14	240866				restatapi	0.30.0		10
+2026-12-19	14:06:50	240720				restatapi	0.30.0	US	86826
+2026-12-19	16:53:44	234280				restatapi	0.24.2	US	35754
